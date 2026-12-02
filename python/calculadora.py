@@ -9,7 +9,7 @@ print('2 - - subtração')
 print('3 - * Multipicação')
 print('4 - / Divisão')
 
-opcao = input ('Qual operação você deseja realizar: ')
+opcao = input('Qual operação você deseja realizar: ')
 
 
 n1 = float(input('Digite o primeiro n°: '))

@@ -1,4 +1,3 @@
-#--------------------------------------------------------
 # DESAFIO 2
 print('Que dia você nasceu? ')
 dia = input()
@@ -7,7 +6,7 @@ mes = input()
 print('Qual Ano você nasceu? ') 
 ano = input()
 
-print('Poderia me informar o anos que estamos nesse momento? ')
+print('Poderia me informar o ano que estamos nesse momento? ')
 ano_atual = input()
 
 idade = int(ano_atual) - int(ano)
